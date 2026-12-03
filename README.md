@@ -32,6 +32,12 @@ UMass Amherst Electrical Engineering student passionate about embedded systems, 
 
 [View my LeetCode profile ↗](https://leetcode.com/u/mao-debug/)
 
+## NeetCode submissions
+
+[![Latest update to my NeetCode submissions](https://img.shields.io/github/last-commit/mao-debug/neetcode-submissions?label=latest%20sync&color=367969)](https://github.com/mao-debug/neetcode-submissions/commits/main/)
+
+I practice on NeetCode as **BlazingHokage945**. [Browse my synced solutions](https://github.com/mao-debug/neetcode-submissions) · [View submission history](https://github.com/mao-debug/neetcode-submissions/commits/main/)
+
 ---
 
 Fogo, Cape Verde · Boston, MA
