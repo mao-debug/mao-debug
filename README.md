@@ -2,7 +2,7 @@
 
 [Portfolio](https://sfaengineeringportfolio.lovable.app/)　·　[LinkedIn](https://www.linkedin.com/in/andradesimao/)　·　[ColorStack](https://www.colorstack.org/)　·　[LeetCode](https://leetcode.com/u/mao-debug/)
 
-Hi, I’m Simao, an electrical engineering student at UMass Amherst. I’m into embedded systems, radio, and computer vision. I especially like building devices that help people, which is what drew me to assistive wearables.
+UMass Amherst Electrical Engineering student passionate about embedded systems, RF, and computer vision, looking to design and prototype next-generation of tech.
 
 ## Workbench
 
