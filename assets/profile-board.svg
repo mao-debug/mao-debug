@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" role="img" aria-labelledby="title">
+<title id="title">Simao Andrade · Electrical Engineering · UMass Amherst</title>
+<defs><pattern id="pads" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#709f99" opacity=".24"/></pattern></defs>
+<rect width="960" height="210" rx="14" fill="#101e26"/>
+<rect x="520" width="440" height="210" fill="url(#pads)"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#3c706d" stroke-width="2"><path d="M570 38h75l42 42h77m-175 54h78l24-24h73m52-12h46l38-38h60m-144 50h58l38-38h48m-144 50h34l50 50h60"/></g>
+<g stroke="#84dbbf" stroke-width="3"><path d="M552 160h84l62-62h66m52-12h32l56-56h37"/></g>
+<path d="M622 185h47l62-62h33" stroke="#e7ba83" stroke-width="2"/>
+<g fill="#101e26" stroke="#84dbbf" stroke-width="2"><circle cx="552" cy="160" r="5"/><circle cx="941" cy="30" r="5"/><rect x="764" y="66" width="52" height="68" rx="6"/></g>
+<rect x="774" y="77" width="32" height="46" rx="3" fill="#213d43"/>
+<circle cx="781" cy="85" r="2" fill="#e7ba83"/>
+</g>
+<g font-family="Arial, sans-serif"><text x="39" y="58" fill="#a4d8ca" font-family="monospace" font-size="16" letter-spacing="3">UMASS AMHERST</text>
+<text x="36" y="122" font-size="60" font-weight="700" fill="#f4f6ee">Simao Andrade</text><text x="40" y="164" font-size="24" fill="#d0dedc">Electrical Engineering</text></g></svg>
