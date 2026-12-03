@@ -1,12 +1,14 @@
-# Simao Andrade
+# ![Simao Andrade · Electrical Engineering · UMass Amherst](assets/profile-board.svg)
 
-**Electrical Engineering · UMass Amherst**
+[Portfolio](https://sfaengineeringportfolio.lovable.app/)　·　[LinkedIn](https://www.linkedin.com/in/andradesimao/)　·　[ColorStack](https://www.colorstack.org/)　·　[LeetCode](https://leetcode.com/u/mao-debug/)
 
-I build circuits and write the firmware that reads them. At Takeda, I worked on manufacturing automation and equipment data. Lately I’ve been building embedded systems, exploring RF, and practicing algorithms in Python.
+I build circuits and write the firmware that reads them. At Takeda, I worked on manufacturing automation and equipment data. My bench projects range from assistive wearables to analog audio and RF.
 
-[Engineering portfolio](https://sfaengineeringportfolio.lovable.app/) · [LinkedIn](https://www.linkedin.com/in/andradesimao/) · [ColorStack](https://www.colorstack.org/) · [VIDI smart glasses](https://vidiai.us/)
+## Workbench
 
-## On the bench
+`C++`　`Python`　`MATLAB`　`ESP32`　`Raspberry Pi`　`LTspice`　`Fusion 360`
+
+## Projects
 
 | Project | What I worked on |
 | --- | --- |
@@ -17,13 +19,11 @@ I build circuits and write the firmware that reads them. At Takeda, I worked on 
 | **NeuroMaker Hand** | Programmed an Arduino Uno to drive the hand’s servos and mapped an infrared remote to hand movements. |
 | **CD4007 · NMOS amplifier** | Built a common-source amplifier, measured its gate, drain, and source voltages, and compared the output at two input amplitudes to study gain compression. |
 
-## LeetCode
+## LeetCode activity
 
-I’m practicing in Python and working on explaining my approach out loud, from the first test case to the time and space complexity.
+[![Simao’s LeetCode stats and recent accepted problems](https://leetcard.jacoblin.cool/mao-debug?theme=dark&ext=activity)](https://leetcode.com/u/mao-debug/)
 
-| Practice log | Problem | Pattern |
-| --- | --- | --- |
-| 01 | [1768 · Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Strings · Two pointers |
+[View my LeetCode profile ↗](https://leetcode.com/u/mao-debug/)
 
 ---
 
