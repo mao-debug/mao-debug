@@ -34,7 +34,7 @@ UMass Amherst Electrical Engineering student passionate about embedded systems, 
 
 ## NeetCode submissions
 
-[![Latest update to my NeetCode submissions](https://img.shields.io/github/last-commit/mao-debug/neetcode-submissions?label=latest%20sync&color=367969)](https://github.com/mao-debug/neetcode-submissions/commits/main/)
+[![NeetCode stats showing distinct synced problems, submission count, and problems per course](https://raw.githubusercontent.com/mao-debug/neetcode-submissions/main/neetcode-stats.svg)](https://github.com/mao-debug/neetcode-submissions)
 
 I practice on NeetCode as **BlazingHokage945**. [Browse my synced solutions](https://github.com/mao-debug/neetcode-submissions) · [View submission history](https://github.com/mao-debug/neetcode-submissions/commits/main/)
 
