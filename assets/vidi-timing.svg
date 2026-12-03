@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 204" role="img" aria-labelledby="title desc">
+  <title id="title">VIDI ultrasonic ranging</title>
+  <desc id="desc">An illustrative timing diagram. A short trigger pulse is followed by an echo pulse whose width represents round-trip travel time.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#294247" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="840" height="204" rx="14" fill="#102326"/>
+  <rect x="134" y="62" width="674" height="112" fill="url(#grid)"/>
+  <g font-family="monospace">
+    <text x="27" y="38" fill="#edf8f4" font-size="21">VIDI / ultrasonic ranging</text>
+    <text x="809" y="37" text-anchor="end" fill="#b0c5c2" font-size="14">TIMING SKETCH</text>
+    <text x="27" y="96" fill="#7ae4c4" font-size="17">TRIG</text>
+    <text x="27" y="155" fill="#efc689" font-size="17">ECHO</text>
+    <text x="589" y="193" text-anchor="middle" fill="#e5eee9" font-size="15">echo pulse width</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linejoin="round">
+    <path d="M134 99H219V72H236V99H808" stroke="#7ae4c4"/>
+    <path d="M134 156H399V130H779V156H808" stroke="#efc689"/>
+  </g>
+  <path d="M399 165v6h380v-6" fill="none" stroke="#a4bbb7"/>
+</svg>
