@@ -2,11 +2,18 @@
 
 [Portfolio](https://sfaengineeringportfolio.lovable.app/)　·　[LinkedIn](https://www.linkedin.com/in/andradesimao/)　·　[ColorStack](https://www.colorstack.org/)　·　[LeetCode](https://leetcode.com/u/mao-debug/)
 
-I build circuits and write the firmware that reads them. At Takeda, I worked on manufacturing automation and equipment data. My bench projects range from assistive wearables to analog audio and RF.
+Hi, I’m Simao, an electrical engineering student at UMass Amherst. I’m into embedded systems, radio, and computer vision. I especially like building devices that help people, which is what drew me to assistive wearables.
 
 ## Workbench
 
-`C++`　`Python`　`MATLAB`　`ESP32`　`Raspberry Pi`　`LTspice`　`Fusion 360`
+| Area | Tools and skills |
+| --- | --- |
+| RF & wireless | `HackRF` · `RTL-SDR` · `nRF24L01+` · Spectrum analysis |
+| Embedded systems | `ESP32` · `Arduino` · `Raspberry Pi` · Embedded Linux · SPI, I²C, UART |
+| Programming & vision | `C` · `C++` · `Python` · `MATLAB` · `Roboflow` |
+| Circuit design & bench testing | `LTspice` · Analog circuit design · Soldering · Oscilloscopes · Multimeters |
+| CAD & prototyping | `SolidWorks` · `Fusion 360` · `AutoCAD` |
+| Manufacturing data | `OSIsoft PI` · `TetraScience SAIL` |
 
 ## Projects
 
