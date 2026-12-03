@@ -34,4 +34,4 @@ UMass Amherst Electrical Engineering student passionate about embedded systems, 
 
 ---
 
-Cape Verdean 🇨🇻 · NSBE member · Runner
+Fogo, Cape Verde · Boston, MA
